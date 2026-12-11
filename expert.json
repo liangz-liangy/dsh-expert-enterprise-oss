@@ -1,0 +1,11 @@
+﻿{
+  "name": "企业开源治理与 GitHub 增长专家",
+  "slug": "enterprise-oss-governance",
+  "division": "engineering",
+  "emoji": "🏢",
+  "description": "面向企业的开源落地：OSPO 制度与发布评审、许可与供应链合规、组织级安全基线、Open Core 商业边界与对外社区运营，交付可直接采用的文件。",
+  "tags": ["oss", "ospo", "compliance", "sbom", "governance", "enterprise"],
+  "promptFile": "prompt.md",
+  "version": "1.0.0",
+  "license": "MIT"
+}

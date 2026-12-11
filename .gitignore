@@ -1,0 +1,7 @@
+﻿# 通用
+.DS_Store
+Thumbs.db
+*.log
+
+# 本地草稿
+draft/
