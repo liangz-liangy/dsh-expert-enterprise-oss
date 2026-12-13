@@ -5,3 +5,5 @@ Thumbs.db
 
 # 本地草稿
 draft/
+
+node_modules/
