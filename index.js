@@ -71,6 +71,14 @@ export function apply(ctx) {
                     constraints: { type: 'array', required: true, items: { type: 'string' } },
                 },
             },
+            render: (_args, value) => {
+                const lines = [
+                    `Open-source briefing: ${value.deliverables.length} deliverables, ${value.gates.length} sign-off owners, ${value.constraints.length} constraints.`,
+                    '',
+                    value.brief,
+                ];
+                return [{ type: 'text', text: lines.join('\n') }];
+            },
         },
         async execute(args) {
             return buildBrief(args);
