@@ -10,14 +10,36 @@
     "./icon": "./icon.svg",
     "./package.json": "./package.json"
   },
-  "files": ["index.js", "brief.js", "prompt.md", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md", "LICENSE"],
+  "files": [
+    "index.js",
+    "brief.js",
+    "prompt.md",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
   "dsh": {
-    "bundle": { "patch": "./cordis.patch.yml" }
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-tools": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0"
+    "@deepseek-ai/dsh-tools": ">=0.1.5-rc.1 <0.3.0-0"
   },
-  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "open-source", "ospo", "sbom", "compliance"],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "open-source",
+    "ospo",
+    "sbom",
+    "compliance"
+  ],
   "license": "MIT",
-  "engines": { "node": ">=22.3" }
+  "engines": {
+    "node": ">=22.3"
+  }
 }
